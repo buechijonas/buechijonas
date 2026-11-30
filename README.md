@@ -14,10 +14,6 @@
 
 <a href="https://wintersehn.ch/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wintersehn-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-wintersehn-light.svg" /><img width="820" alt="wintersehn - my personal portfolio" src="assets/card-wintersehn-light.svg" /></picture></a>
 
-## Timeline
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg" /><img width="820" alt="Timeline: Jr. Software Engineer at histify AG (2025 – Present), Apprentice at histify AG (2024 – 2025), Fabasoft 4teamwork AG (2022 – 2024) and Berufsbildungscenter AG (2021 – 2022)" src="assets/timeline-light.svg" /></picture>
-
 ## Knowledge
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/knowledge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/knowledge-light.svg" /><img width="820" alt="Knowledge: Python, JavaScript, HTML5, CSS3, Django, Vue.js, Vuetify, Tailwind CSS, Vite, Playwright, PostgreSQL, MySQL, Docker, Kubernetes, Nginx, Caddy, Authentik, Git, Jira, Confluence, Figma, VS Code, macOS, Linux" src="assets/knowledge-light.svg" /></picture>
