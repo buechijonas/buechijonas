@@ -3,11 +3,11 @@
   <rect x="24.5" y="24.5" width="229" height="221" rx="10" fill="none" stroke="#e5e7eb"/>
   <text x="40" y="52" font-size="11" font-weight="600" letter-spacing="0.8" fill="#6b7280">WEEKDAYS</text>
   <text x="40" y="72" font-size="12.5" fill="#6b7280">Most active on <tspan fill="#111827" font-weight="600">Wednesday</tspan></text>
-  <rect x="45.1" y="105.7" width="18" height="110.3" rx="3" fill="#fca5a5"><title>331 contributions on Mondays</title></rect>
-  <text x="54.1" y="100.7" text-anchor="middle" font-size="10" fill="#6b7280">331</text>
+  <rect x="45.1" y="105.3" width="18" height="110.7" rx="3" fill="#fca5a5"><title>332 contributions on Mondays</title></rect>
+  <text x="54.1" y="100.3" text-anchor="middle" font-size="10" fill="#6b7280">332</text>
   <text x="54.1" y="232" text-anchor="middle" font-size="10.5" fill="#6b7280">Mon</text>
-  <rect x="73.4" y="142.7" width="18" height="73.3" rx="3" fill="#fca5a5"><title>220 contributions on Tuesdays</title></rect>
-  <text x="82.4" y="137.7" text-anchor="middle" font-size="10" fill="#6b7280">220</text>
+  <rect x="73.4" y="141.0" width="18" height="75.0" rx="3" fill="#fca5a5"><title>225 contributions on Tuesdays</title></rect>
+  <text x="82.4" y="136.0" text-anchor="middle" font-size="10" fill="#6b7280">225</text>
   <text x="82.4" y="232" text-anchor="middle" font-size="10.5" fill="#6b7280">Tue</text>
   <rect x="101.7" y="104.0" width="18" height="112.0" rx="3" fill="#dc2626"><title>336 contributions on Wednesdays</title></rect>
   <text x="110.7" y="99.0" text-anchor="middle" font-size="10" fill="#6b7280">336</text>
